@@ -1,7 +1,8 @@
 var artistNames = [
     "Space Travelers",
     "Gravy Sauce",
-    "Gravy Sauce on Tap"
+    "Gravy Sauce on Tap",
+    "Sheriff Octopus",
 ]
 
 console.log(artistNames.length)
